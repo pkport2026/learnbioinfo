@@ -1,1 +1,1 @@
-# learnbioinfo
+# bioinfoquest
